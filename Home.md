@@ -1,4 +1,4 @@
-Here you will find the procedures to adjust posters and the staff list in the new Vanguard map.
+Here you will find the procedures to adjust posters and the staff list in the new Mind Gap map.
 
 ***
 # Step 1: [Install and set up GitHub Desktop](https://github.com/MIND-GAP/MGVENUE/wiki/GitHub-Desktop)
