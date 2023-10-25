@@ -16,7 +16,7 @@ _ℹ️ The staff list gets re-downloaded every minute in-game._
 
 > 3. Edit the `Admin.txt` or `VIP.txt` file. One name per line. **This is case-sensitive!**
 
-__‼️ Does the person's username you want to add look like this: `geoid ジオイドVRC` or does it have special (non-alphanumerical) characters?__
+__‼️ Does the person's username you want to add look like this: `LOUNA ルーナ` or does it have special (non-alphanumerical) characters?__
  [Watch this timestamped YouTube video](https://www.youtube.com/watch?v=IxWnYm8f7AA&t=795s)
 
 
